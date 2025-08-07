@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "SpaceX Crew-10 Returns to Earth Today",
+    "summary": "NASA and SpaceX are targeting no earlier than 12:05 p.m. EDT, Thursday, Aug. 7, for the undocking of the agency's SpaceX Crew-10 mission from the International Space Station. The crew has completed their 6-month mission conducting scientific experiments and maintenance.",
+    "date": "August 7, 2025",
+    "category": "Space Missions",
+    "source": "NASA/SpaceX",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "James Webb Discovers 2,500+ Hidden Galaxies",
+    "summary": "Webb's revisit to the iconic Hubble Ultra Deep Field reveals over 2,500 galaxies, many from the first billion years of cosmic history. This unprecedented deep field image provides new insights into early universe formation and galaxy evolution.",
+    "date": "August 5, 2025",
+    "category": "Deep Space",
+    "source": "NASA/ESA/CSA",
+    "featured": false
+  },
+  {
+    "id": 3,
+    "title": "Perseid Meteor Shower Peaks Tonight",
+    "summary": "The celebrated annual meteor shower peaks on August 12-13, producing up to 60 meteors per hour. Though a nearly full Moon will wash out fainter meteors, the brightest fireballs will still be visible to observers in dark locations.",
+    "date": "August 12-13, 2025",
+    "category": "Planetary Observation",
+    "source": "NASA",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "Interstellar Comet 3I/ATLAS Discovered",
+    "summary": "NASA's ATLAS survey telescope discovered the third known interstellar comet, 3I/ATLAS, arriving from the constellation Sagittarius. The comet poses no threat to Earth and offers scientists a rare glimpse of material from another star system.",
+    "date": "July 15, 2025",
+    "category": "Solar System",
+    "source": "NASA",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "Mars Rover Curiosity Celebrates 13 Years",
+    "summary": "NASA's Curiosity rover marks 13 years on Mars with new autonomous capabilities and continued exploration of ancient Martian climate. Recent discoveries include evidence of seasonal methane variations and complex organic molecules in Martian rocks.",
+    "date": "August 6, 2025",
+    "category": "Mars Exploration",
+    "source": "NASA JPL",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "James Webb Spots Primordial Black Holes",
+    "summary": "JWST observations reveal nine mysterious light sources from when the universe was only 100-200 million years old. These could be primordial black holes formed shortly after the Big Bang, offering clues about dark matter and early cosmic evolution.",
+    "date": "August 4, 2025",
+    "category": "Deep Space",
+    "source": "Scientific American",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "title": "Venus-Jupiter Conjunction This Weekend",
+    "summary": "The two brightest planets appear closest on August 11th and 12th, separated by only about a degree in the early morning sky. This spectacular conjunction will be visible worldwide before sunrise, weather permitting.",
+    "date": "August 11-12, 2025",
+    "category": "Planetary Observation",
+    "source": "NASA",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "title": "Webb Telescope Finds Lonely Planet Builders",
+    "summary": "James Webb Space Telescope finds giant, lonely exoplanets can build their own planetary friends without a parent star. These rogue planets may form their own mini-systems in the depths of interstellar space.",
+    "date": "July 30, 2025",
+    "category": "Deep Space",
+    "source": "NASA/ESA",
+    "featured": false
+  }
+]
